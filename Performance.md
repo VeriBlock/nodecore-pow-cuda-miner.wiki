@@ -35,7 +35,7 @@ Please post your measured performance numbers here. Fields that are unknown can 
 Titan V
 </td>
 <td>
-812
+840
 </td>
 <td>
 Win10
