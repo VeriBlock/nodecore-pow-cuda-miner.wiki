@@ -21,10 +21,10 @@ Please post your measured performance numbers here. Fields that are unknown can 
 <b>Core</b>
 </td>
 <td>
-<b>-bs X</b>
+<b>-bs</b>
 </td>
 <td>
-<b>-tpb X</b>
+<b>-tpb</b>
 </td>
 <td>
 <b>Power</b>
