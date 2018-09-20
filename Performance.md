@@ -35,6 +35,35 @@ Please post your measured performance numbers here. Fields that are unknown can 
 Titan V
 </td>
 <td>
+1012
+</td>
+<td>
+Win10
+</td>
+<td>
+398.82
+</td>
+<td>
+v1.0
+</td>
+<td>
+1515 MHz
+</td>
+<td>
+240
+</td>
+<td>
+1024
+</td>
+<td>
+~192W
+</td>
+</tr>
+<tr>
+<td>
+Titan V
+</td>
+<td>
 840
 </td>
 <td>
