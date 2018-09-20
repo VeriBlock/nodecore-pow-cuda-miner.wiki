@@ -59,4 +59,33 @@ v1.0
 ~163W
 </td>
 </tr>
+<tr>
+<td>
+GTX 1060 6G
+</td>
+<td>
+318
+</td>
+<td>
+Win10
+</td>
+<td>
+398.82
+</td>
+<td>
+v1.0
+</td>
+<td>
+1822 MHz
+</td>
+<td>
+400
+</td>
+<td>
+1024
+</td>
+<td>
+~120W
+</td>
+</tr>
 </table>
