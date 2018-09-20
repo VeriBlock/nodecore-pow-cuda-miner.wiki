@@ -6,28 +6,28 @@ Please post your measured performance numbers here. Fields that are unknown can 
 <b>GPU</b>
 </td>
 <td>
-<b>Hashrate (MH/s)</b>
+<b>MH/s</b>
 </td>
 <td>
-<b>Operating System</b>
+<b>OS</b>
 </td>
 <td>
-<b>NVidia Driver Version</b>
+<b>Driver</b>
 </td>
 <td>
-<b>Miner Version</b>
+<b>Version</b>
 </td>
 <td>
-<b>Core Clock</b>
+<b>Core</b>
 </td>
 <td>
-<b>Blocksize (-bs X)</b>
+<b>-bs X</b>
 </td>
 <td>
-<b>Threads Per Block (-tpb X)</b>
+<b>-tpb X</b>
 </td>
 <td>
-<b>Comments</b>
+<b>Power</b>
 </td>
 </tr>
 <tr>
@@ -35,10 +35,10 @@ Please post your measured performance numbers here. Fields that are unknown can 
 Titan V
 </td>
 <td>
-812 MH/s
+812
 </td>
 <td>
-Windows 10
+Win10
 </td>
 <td>
 398.82
@@ -47,7 +47,7 @@ Windows 10
 v1.0
 </td>
 <td>
-1515 MHz (+90 OC)
+1515 MHz
 </td>
 <td>
 240
@@ -56,7 +56,7 @@ v1.0
 512
 </td>
 <td>
-~163W (reported by nvidia-smi)
+~163W
 </td>
 </tr>
 </table>
