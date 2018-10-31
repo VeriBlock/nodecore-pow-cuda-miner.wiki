@@ -175,4 +175,33 @@ v1.0
 ~120W
 </td>
 </tr>
+        <tr>
+            <td>
+                GTX 1070
+            </td>
+            <td>
+                420-460
+            </td>
+            <td>
+                Win10
+            </td>
+            <td>
+                416.34
+            </td>
+            <td>
+                v3.5
+            </td>
+            <td>
+                1720 MHz
+            </td>
+            <td>
+                default
+            </td>
+            <td>
+                default
+            </td>
+            <td>
+                90%
+            </td>
+        </tr>
 </table>
