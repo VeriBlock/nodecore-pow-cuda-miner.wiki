@@ -180,7 +180,7 @@ v1.0
                 GTX 1070
             </td>
             <td>
-                420-460
+                440
             </td>
             <td>
                 Win10
@@ -204,4 +204,44 @@ v1.0
                 90%
             </td>
         </tr>
+
+<tr>
+    <td>
+        GTX 1060
+    </td>
+    <td>
+        275
+    </td>
+    <td>
+        Centos 7
+    </td>
+    <td></td>
+    <td>
+        v3.5
+    </td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>
+        GTX 1060
+    </td>
+    <td>
+        275
+    </td>
+    <td>
+        Centos 7
+    </td>
+    <td></td>
+    <td>
+        v3.5
+    </td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
 </table>
