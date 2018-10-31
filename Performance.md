@@ -119,6 +119,35 @@ v1.0
 </tr>
 <tr>
 <td>
+1080ti
+</td>
+<td>
+760
+</td>
+<td>
+Ubuntu 16.04
+</td>
+<td>
+390.87
+</td>
+<td>
+v1.0
+</td>
+<td>
+1544 MHz
+</td>
+<td>
+1024
+</td>
+<td>
+1280
+</td>
+<td>
+~280W
+</td>
+</tr>
+<tr>
+<td>
 GTX 1060 6G
 </td>
 <td>
