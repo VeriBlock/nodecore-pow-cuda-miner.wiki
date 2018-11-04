@@ -244,4 +244,25 @@ v1.0
     <td></td>
     <td></td>
 </tr>
+
+<tr>
+    <td>
+        GTX 1080
+    </td>
+    <td>
+        650
+    </td>
+    <td>
+        Win 10
+    </td>
+    <td>416.16</td>
+    <td>
+        v3.5
+    </td>
+    <td>1950Mhz</td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
 </table>
