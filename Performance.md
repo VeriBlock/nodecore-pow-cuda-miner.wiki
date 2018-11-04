@@ -227,26 +227,6 @@ v1.0
 
 <tr>
     <td>
-        GTX 1060
-    </td>
-    <td>
-        275
-    </td>
-    <td>
-        Centos 7
-    </td>
-    <td></td>
-    <td>
-        v3.5
-    </td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-</tr>
-
-<tr>
-    <td>
         GTX 1080
     </td>
     <td>
@@ -259,7 +239,7 @@ v1.0
     <td>
         v3.5
     </td>
-    <td>1950Mhz</td>
+    <td>1950 Mhz</td>
     <td></td>
     <td></td>
     <td></td>
